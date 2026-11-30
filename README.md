@@ -2,8 +2,6 @@
 
 # Hey, I'm Adina 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=5FA83A&center=true&vCenter=true&width=640&lines=Software+Engineer;Technical+Project+Manager;ML+tinkerer)](https://jecraftx.github.io/adinameir.github.io/)
-
 [![Website](https://img.shields.io/badge/Website-5fa83a?style=for-the-badge&logo=minetest&logoColor=white)](https://jecraftx.github.io/adinameir.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameiremkhankyzy@gmail.com)
