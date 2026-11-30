@@ -16,10 +16,6 @@
 - Into **full-stack apps, machine learning and the stock market**
 - Speak English, Russian, Kazakh and Korean
 
-### Projects
-- **StockSmart**: full-stack trading journal with live prices and alerts (NestJS, React, Supabase)
-- **Tweet Sentiment vs Stocks**: FinBERT and RoBERTa models linking financial tweets to price moves (Python, LSTM)
-
 ### Tech
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
