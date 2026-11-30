@@ -39,6 +39,5 @@
 <img height="170px" src="https://github-readme-stats.vercel.app/api?username=jecraftx&show_icons=true&title_color=3f7a25&icon_color=5fa83a&text_color=2b2b2b&bg_color=ffffff"/>
 <img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jecraftx&layout=compact&title_color=3f7a25&text_color=2b2b2b&bg_color=ffffff"/>
 
-Built block by block in Seoul.
 
 </div>
