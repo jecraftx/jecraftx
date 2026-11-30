@@ -30,8 +30,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Learning](https://img.shields.io/badge/Anything_else-Happy_to_learn-5fa83a?style=flat-square)
 
-*Not on the list? I pick up new tools quickly when a project needs them.*
-
 ---
 
 <div align="center">
